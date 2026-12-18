@@ -1,0 +1,42 @@
+<svg viewBox="0 0 720 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pcBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#04020f"/><stop offset="55%" stop-color="#0b0a2c"/><stop offset="100%" stop-color="#070520"/></linearGradient>
+    <linearGradient id="pcBorder" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#d946ef"/></linearGradient>
+    <radialGradient id="pcGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <pattern id="pcGrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#2a1f55" stroke-width="1" opacity="0.4"/></pattern>
+    <clipPath id="pcClip"><rect width="720" height="470" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#pcClip)">
+    <rect width="720" height="470" fill="url(#pcBg)"/><rect width="720" height="470" fill="url(#pcGrid)"/>
+    <g opacity="0.16">
+      <rect x="120" y="-160" width="1.2" height="90" fill="#3b8cff"><animate attributeName="y" values="-160;470" dur="7.5s" repeatCount="indefinite"/></rect>
+      <rect x="340" y="-200" width="1.2" height="70" fill="#22d3ee"><animate attributeName="y" values="-200;470" dur="9s" begin="2s" repeatCount="indefinite"/></rect>
+      <rect x="580" y="-180" width="1.2" height="80" fill="#d946ef"><animate attributeName="y" values="-180;470" dur="8.2s" begin="1s" repeatCount="indefinite"/></rect>
+    </g>
+    <circle cx="660" cy="30" r="170" fill="url(#pcGlow)"/>
+  </g>
+  <rect x="1" y="1" width="718" height="468" rx="19" fill="none" stroke="url(#pcBorder)" stroke-width="1.6"/>
+  <text x="28" y="42" font-family="'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#ece8ff">📊 Featured Projects</text>
+  <text x="28" y="76" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13.5" font-weight="700" fill="#22d3ee">Supervised Machine Learning</text>
+  <g font-family="'Segoe UI',sans-serif" font-size="13" fill="#cdc6ee">
+    <text x="28" y="102">📩 <tspan fill="#f1edff" font-weight="600">Message Intelligence System</tspan> — spam detection · KNN, SVM, Naive Bayes</text>
+    <text x="28" y="126">⚠️ <tspan fill="#f1edff" font-weight="600">Risk Alert Classifier</tspan> — imbalanced banking-risk · SMOTE, RF</text>
+    <text x="28" y="150">🧮 <tspan fill="#f1edff" font-weight="600">Advanced Regression Engine</tspan> — Ridge, Lasso, SVR · cross-validation</text>
+    <text x="28" y="174">🏠 <tspan fill="#f1edff" font-weight="600">House Price Prediction</tspan> — Ames housing · Ridge, Lasso, XGBoost</text>
+    <text x="28" y="198">🎯 <tspan fill="#f1edff" font-weight="600">Smart Outcome Predictor</tspan> — bagging, boosting, stacking ensembles</text>
+  </g>
+  <line x1="28" y1="214" x2="692" y2="214" stroke="#3b2a7a"/>
+  <text x="28" y="242" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13.5" font-weight="700" fill="#22d3ee">Unsupervised Learning</text>
+  <g font-family="'Segoe UI',sans-serif" font-size="13" fill="#cdc6ee">
+    <text x="28" y="268">💳 <tspan fill="#f1edff" font-weight="600">Credit Card Segmentation</tspan> — K-Means · Hierarchical · DBSCAN</text>
+    <text x="28" y="292">🛍️ <tspan fill="#f1edff" font-weight="600">Mall Customer Segmentation</tspan> — K-Means · Hierarchical · DBSCAN</text>
+  </g>
+  <line x1="28" y1="308" x2="692" y2="308" stroke="#3b2a7a"/>
+  <text x="28" y="336" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13.5" font-weight="700" fill="#22d3ee">Data Analytics</text>
+  <g font-family="'Segoe UI',sans-serif" font-size="13" fill="#cdc6ee">
+    <text x="28" y="362">📊 <tspan fill="#f1edff" font-weight="600">Training Performance Analysis</tspan> — Excel · SQL · Python · Power BI</text>
+    <text x="28" y="386">📦 <tspan fill="#f1edff" font-weight="600">Inventory Planning Analysis</tspan> — Excel · SQL · Python · Power BI</text>
+  </g>
+  <text x="28" y="418" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12.5" fill="#a5b4fc">git clone <tspan fill="#b9b3dd">github.com/ayushkirtanpatel-byte/&lt;project&gt;</tspan></text>
+  <text x="28" y="448" font-family="'Segoe UI',sans-serif" font-style="italic" font-size="12.5" fill="#7a70b8">"Models are only useful when they explain themselves."</text>
+</svg>
