@@ -69,7 +69,13 @@
 
 ### 📫 Let's Connect
 
+<!-- <a href="https://github.com/ayushkirtanpatel-byte"><img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> -->
+
+### 📫 Let's Connect
+
 <a href="https://github.com/ayushkirtanpatel-byte"><img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ayush-pokar-2a7a46375/"><img src="https://img.shields.io/badge/LinkedIn-d946ef?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ayushkirtanpatel@gmail.com&su=Hello%20Ayush"><img src="https://img.shields.io/badge/Gmail-3b8cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <!-- Add these when ready (replace the links):
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-3b8cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-d946ef?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
